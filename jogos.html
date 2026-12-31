@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#09090b" />
+  <title>P4TR40 — Jogos Mobile</title>
+  <link rel="icon" type="image/jpeg" href="avatar.jpg" />
+  <meta name="description" content="Jogos Mobile e mods selecionados por P4TR40." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Glow -->
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="container subpage-top">
+    <a href="index.html" class="btn-back">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6" />
+      </svg>
+      <span data-i18n="back_btn">Voltar</span>
+    </a>
+
+    <div class="lang-switch" role="group" aria-label="Idioma">
+      <button type="button" class="lang-btn" data-lang="pt">PT</button>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+      <button type="button" class="lang-btn" data-lang="es">ES</button>
+    </div>
+  </header>
+
+  <main class="container subpage-hero">
+    <span class="section-eyebrow" data-i18n="games_eyebrow">GAMING &amp; CONTEÚDO</span>
+    <h1 class="subpage-title" data-i18n="games_title">Jogos Mobile</h1>
+    <p class="hero-subtitle" data-i18n="games_desc">
+      Os melhores mods estão aqui.
+    </p>
+
+    <section class="game-list-grid" id="gamesListGrid" aria-label="Lista de jogos">
+      <!-- Caixas preenchidas via JavaScript -->
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="currentYear"></span> <strong>P4TR40</strong>. <span data-i18n="footer_rights">Todos os direitos reservados.</span></p>
+  </footer>
+
+  <script>
+    /**
+     * LISTA DE JOGOS — Edite aqui para adicionar, remover ou trocar ícones e links.
+     * Em `icon`, você pode colocar o caminho de uma imagem (ex: 'f1.jpg') ou deixar vazio para usar o ícone padrão.
+     */
+    const GAMES_LIST = [
+      {
+        name: 'F1 Mobile Racing',
+        icon: 'f1-mobile.webp',
+        link: 'f1-mobile.html',
+        desc: {
+          pt: 'Versão: 7.0',
+          en: 'Version: 7.0',
+          es: 'versión: 7.0',
+        },
+      },
+      {
+        name: 'Real Racing 3',
+        icon: 'real-racing-3.webp',
+        link: 'real-racing-3.html',
+        desc: {
+          pt: 'Versão: 1.0',
+          en: 'Version: 1.0',
+          es: 'versión: 1.0',
+        },
+      },
+      {
+        name: 'Gran Velocita',
+        icon: 'gran-velocita.avif',
+        link: 'gran-velocita.html',
+        desc: {
+          pt: 'Versão: 4.0',
+          en: 'Version: 4.0',
+          es: 'versión: 4.0',
+        },
+      },
+    ];
+
+    const SUB_I18N = {
+      pt: {
+        html_lang: 'pt-BR',
+        page_title: 'P4TR40 — Jogos Mobile',
+        back_btn: 'Voltar',
+        games_eyebrow: 'GAMING & CONTEÚDO',
+        games_title: 'Jogos Mobile',
+        games_desc: 'Os melhores mods estão aqui.',
+        footer_rights: 'Todos os direitos reservados.',
+      },
+      en: {
+        html_lang: 'en',
+        page_title: 'P4TR40 — Mobile Games',
+        back_btn: 'Back',
+        games_eyebrow: 'GAMING & CONTENT',
+        games_title: 'Mobile Games',
+        games_desc: 'The best mods are right here.',
+        footer_rights: 'All rights reserved.',
+      },
+      es: {
+        html_lang: 'es',
+        page_title: 'P4TR40 — Juegos Móviles',
+        back_btn: 'Volver',
+        games_eyebrow: 'GAMING Y CONTENIDO',
+        games_title: 'Juegos Móviles',
+        games_desc: 'Los mejores mods están aquí.',
+        footer_rights: 'Todos los derechos reservados.',
+      },
+    };
+
+    const gamesListGrid = document.getElementById('gamesListGrid');
+
+    function renderGames(lang) {
+      gamesListGrid.innerHTML = '';
+      GAMES_LIST.forEach((game) => {
+        const hasLink = game.link && game.link !== '#';
+        const card = document.createElement(hasLink ? 'a' : 'div');
+        card.className = 'game-list-card';
+        if (hasLink) {
+          card.href = game.link;
+          if (/^https?:\/\//i.test(game.link)) {
+            card.target = '_blank';
+            card.rel = 'noopener noreferrer';
+          }
+        }
+
+        const fallbackSvg = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+               <path d="M6 12h4M8 10v4M15 13h.01M18 11h.01" />
+               <rect x="2" y="6" width="20" height="12" rx="4" />
+             </svg>`;
+
+        const iconHtml = game.icon
+          ? `<img src="${game.icon}" alt="${game.name}" loading="lazy" onerror="this.parentElement.innerHTML='${fallbackSvg.replace(/"/g, '&quot;').replace(/\n/g, '')}'" />`
+          : fallbackSvg;
+
+        const description = (game.desc && (game.desc[lang] || game.desc.pt)) || '';
+
+        card.innerHTML = `
+          <div class="game-list-icon">${iconHtml}</div>
+          <div class="game-list-info">
+            <h2 class="game-list-title">${game.name}</h2>
+            <p class="game-list-desc">${description}</p>
+          </div>
+          ${hasLink ? '<span class="social-arrow" aria-hidden="true">↗</span>' : ''}
+        `;
+
+        gamesListGrid.appendChild(card);
+      });
+    }
+
+    function detectLang() {
+      try {
+        const saved = localStorage.getItem('p4tr40_lang');
+        if (saved && SUB_I18N[saved]) return saved;
+      } catch (_) {}
+
+      const langs = (navigator.languages && navigator.languages.length)
+        ? navigator.languages
+        : [navigator.language || 'en'];
+
+      for (const raw of langs) {
+        const code = String(raw).toLowerCase().split('-')[0];
+        if (code === 'pt') return 'pt';
+        if (code === 'es') return 'es';
+        if (code === 'en') return 'en';
+      }
+      return 'en';
+    }
+
+    function applySubLang(lang, save = false) {
+      const code = SUB_I18N[lang] ? lang : 'en';
+      const dict = SUB_I18N[code];
+      document.documentElement.lang = dict.html_lang;
+      document.title = dict.page_title;
+
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.textContent = dict[key];
+      });
+
+      document.querySelectorAll('.lang-btn').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.lang === code);
+      });
+
+      renderGames(code);
+
+      if (save) {
+        try { localStorage.setItem('p4tr40_lang', code); } catch (_) {}
+      }
+    }
+
+    document.querySelectorAll('.lang-btn').forEach((btn) => {
+      btn.addEventListener('click', () => applySubLang(btn.dataset.lang, true));
+    });
+
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+    applySubLang(detectLang(), false);
+  </script>
+</body>
+</html>

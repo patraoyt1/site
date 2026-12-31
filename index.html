@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#09090b" />
+  <title>P4TR40 — Criador de Conteúdo</title>
+  <link rel="icon" type="image/jpeg" href="avatar.jpg" />
+  <meta name="description" content="Site oficial de P4TR40. Criador de conteúdo digital: vídeos, lives, bastidores e todas as redes em um só lugar." />
+
+  <!-- Google Fonts: Outfit (Display) + Plus Jakarta Sans (Body) + JetBrains Mono (Badges/Stats) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Glow -->
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <main>
+    <!-- Hero Section (Mobile-First Compact & Punchy) -->
+    <section id="inicio" class="hero container">
+      <div class="hero-top-row">
+        <div class="creator-pill">
+          <span class="pulse-dot"></span>
+          <span data-i18n="hero_pill">CONTEÚDO NOVO TODA SEMANA</span>
+        </div>
+
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn" data-lang="pt">PT</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+        </div>
+      </div>
+
+      <div class="hero-profile">
+        <div class="avatar-ring">
+          <div class="avatar-core">
+            <img src="avatar.jpg" alt="Foto de perfil P4TR40" class="avatar-img" />
+          </div>
+        </div>
+        <div class="hero-identity">
+          <h1 class="hero-title">P4TR40</h1>
+          <div class="hero-verified">
+            <span class="verified-dot" title="Perfil Verificado">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+              </svg>
+            </span>
+            <span data-i18n="verified_label">Perfil Verificado</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="hero-subtitle" data-i18n="hero_subtitle">
+        Criador de conteúdo digital</p>
+
+      <!-- Ícones das Redes Sociais -->
+      <div class="hero-socials" aria-label="Redes sociais">
+        <a
+          href="https://www.youtube.com/@P4TR40"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hero-social-btn"
+          aria-label="YouTube"
+          title="YouTube"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          </svg>
+          <span>YouTube</span>
+        </a>
+
+        <a
+          href="https://www.instagram.com/patraoyt1/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hero-social-btn"
+          aria-label="Instagram"
+          title="Instagram"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+          <span>Instagram</span>
+        </a>
+
+        <a
+          href="https://www.tiktok.com/@patraoyt1"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hero-social-btn"
+          aria-label="TikTok"
+          title="TikTok"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.71a8.21 8.21 0 0 0 4.76 1.52V6.78a4.85 4.85 0 0 1-1-.09z"/>
+          </svg>
+          <span>TikTok</span>
+        </a>
+
+        <a
+          href="mailto:contatopatrao@hotmail.com"
+          class="hero-social-btn"
+          aria-label="E-mail"
+          title="E-mail"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          <span>E-mail</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Vídeos Recentes: Carrossel Contínuo da Direita para a Esquerda -->
+    <section id="videos" class="marquee-section">
+      <div class="container section-header">
+        <div>
+          <span class="section-eyebrow">YOUTUBE</span>
+          <h2 class="section-title" data-i18n="videos_title">Vídeos Mais Recentes</h2>
+        </div>
+
+        <button
+          type="button"
+          id="toggleMarqueeBtn"
+          class="btn-pill-control"
+          aria-pressed="false"
+          title="Pausar ou retomar rolagem automática"
+        >
+          <span class="control-icon" id="controlIcon">❚❚</span>
+          <span id="controlLabel">Pausar</span>
+        </button>
+      </div>
+
+      <!-- Marquee Viewport (Right -> Left Infinite Scroll) -->
+      <div class="marquee-wrapper" id="marqueeWrapper" aria-label="Carrossel de vídeos recentes">
+        <div class="marquee-track" id="marqueeTrack">
+          <!-- Os cards são inseridos via JavaScript e duplicados para loop infinito perfeito -->
+        </div>
+      </div>
+
+      <div class="container marquee-hint">
+        <span data-i18n="marquee_hint">Toque em qualquer vídeo para assistir • Deslize ou pause quando quiser</span>
+      </div>
+    </section>
+
+    <!-- Ferramentas de Uso -->
+    <section id="ferramentas" class="container section-block">
+      <div class="section-header-simple">
+        <span class="section-eyebrow" data-i18n="tools_eyebrow">SETUP &amp; PRODUÇÃO</span>
+        <h2 class="section-title" data-i18n="tools_title">Ferramentas de Uso</h2>
+      </div>
+
+      <div class="tools-grid">
+        <a
+          href="https://play.google.com/store/apps/details?id=br.com.firstpxstudio.recordx"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="tool-card tool-card-link"
+        >
+          <div class="tool-icon tool-icon-img">
+            <img src="recordx.jpg" alt="Ícone do aplicativo RecordX" />
+          </div>
+          <div class="tool-info">
+            <span class="bento-tag" data-i18n="recordx_tag">GRAVADOR DE TELA</span>
+            <h3 class="tool-title">RECORDX</h3>
+            <p class="tool-desc" data-i18n="recordx_desc">Um gravador de tela profissional feito para Criadores de Conteúdo.</p>
+          </div>
+          <span class="social-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Criações HTML & GitHub -->
+    <section id="criacoes" class="container section-block">
+      <div class="section-header-simple">
+        <span class="section-eyebrow" data-i18n="creations_eyebrow">CÓDIGO &amp; PROJETOS</span>
+        <h2 class="section-title" data-i18n="creations_title">Criações HTML</h2>
+      </div>
+
+      <p class="creations-desc" data-i18n="creations_desc">
+        Projetos desenvolvidos em HTML.
+      </p>
+
+      <a
+        href="https://patraoyt1.github.io/hub2/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="github-cta"
+      >
+        <div class="github-cta-left">
+          <div class="github-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+            </svg>
+          </div>
+          <div class="github-cta-text">
+            <strong data-i18n="github_title">Acessar GitHub</strong>
+            <span data-i18n="github_subtitle">Algumas criações minhas</span>
+          </div>
+        </div>
+        <span class="github-cta-pill">
+          <span data-i18n="github_btn">Explorar</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10" />
+          </svg>
+        </span>
+      </a>
+    </section>
+
+    <!-- Jogos Mobile -->
+    <section id="jogos" class="container section-block">
+      <div class="section-header-simple">
+        <span class="section-eyebrow" data-i18n="games_eyebrow">GAMING &amp; CONTEÚDO</span>
+        <h2 class="section-title" data-i18n="games_title">Jogos Mobile</h2>
+      </div>
+
+      <p class="creations-desc" data-i18n="games_desc">
+        Os melhores mods do canal estão aqui.
+      </p>
+
+      <a
+        href="jogos.html"
+        class="github-cta github-cta-green"
+      >
+        <div class="github-cta-left">
+          <div class="github-icon-box" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 12h4M8 10v4M15 13h.01M18 11h.01" />
+              <rect x="2" y="6" width="20" height="12" rx="4" />
+            </svg>
+          </div>
+          <div class="github-cta-text">
+            <strong data-i18n="games_cta_title">Ver Todos os Jogos</strong>
+            <span data-i18n="games_cta_subtitle">Lista completa de jogos do canal</span>
+          </div>
+        </div>
+        <span class="github-cta-pill">
+          <span data-i18n="github_btn">Explorar</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10" />
+          </svg>
+        </span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="currentYear"></span> <strong>P4TR40</strong>. <span data-i18n="footer_rights">Todos os direitos reservados.</span></p>
+  </footer>
+
+  <!-- Video Preview Modal (Bottom-Sheet style on Mobile) -->
+  <div class="modal-backdrop" id="videoModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <div class="modal-handle" aria-hidden="true"></div>
+      <div class="modal-header">
+        <span class="modal-badge" id="modalBadge">NOVO VÍDEO</span>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Fechar player">✕</button>
+      </div>
+
+      <div class="modal-player" id="modalPlayer">
+        <!-- Iframe ou preview inserido dinamicamente -->
+      </div>
+
+      <div class="modal-body">
+        <h3 class="modal-title" id="modalTitle">Título do Vídeo</h3>
+        <p class="modal-meta" id="modalMeta">12 mil visualizações • há 2 dias</p>
+        <a
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          id="modalYoutubeLink"
+          class="btn-primary modal-yt-btn"
+        >
+          <span data-i18n="modal_open_yt">Abrir no App do YouTube</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M7 7h10v10" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
